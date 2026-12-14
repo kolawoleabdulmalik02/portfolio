@@ -109,7 +109,7 @@ a:focus-visible {
      display: none;
     background: transparent;
     border: none;
-    color: white;
+    color:var(--primary);
     font-size: 1.7rem;
     cursor: pointer;
     padding: 0.5rem;
