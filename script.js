@@ -9,27 +9,8 @@ colorBtn.addEventListener("click", () => {
 });
 
 
-const hamburger = document.getElementById("hamburger");
-const hamburgerIcon = document.getElementById("hamburgerIcon");
-const navLinks = document.getElementById("mobileMenu");
-
-hamburger.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
-  
-  if (navLinks.classList.contains("active")) {
-    hamburgerIcon.classList.replace("fa-bars", "fa-xmark");
-  } else {
-    hamburgerIcon.classList.replace("fa-xmark", "fa-bars");
-  }
-});
-
-document.querySelectorAll(".nav-action a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("active");
-    hamburgerIcon.classList.replace("fa-xmark", "fa-bars");
-  });
-});
-
+document.querySelector('.hamburger').addEventListener('click', () =>
+document.querySelector('.nav-action').classList.toggle('active'));
 
 const observerOptions = {
   root: null,

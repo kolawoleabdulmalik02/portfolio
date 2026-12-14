@@ -760,7 +760,7 @@ button{
   }
 
   .nav-action.active {
-    display: flex;
+    display: block !important;
   }
 
   .nav-action li {
