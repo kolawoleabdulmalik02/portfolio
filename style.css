@@ -115,12 +115,20 @@ a:focus-visible {
     background: transparent;
     border: none;
 }
-.hamburger {
-  display: none;
-  font-size: 1.5rem;
-  color: var(--nav-text);
+
+ .hamburger{
+  background: none;
+  border: 0;
+  padding: 8px;
   cursor: pointer;
-}
+  position: relative;
+  z-index: 1001;
+  display: none;
+  font-size: 20px;
+ }
+ .hamburger i, .hamburger svg{
+  pointer-events: none
+ }
 .hero-section{
             background: linear-gradient(to left, rgba(0,0,0,0.4)), url();
             height: 100vh;
@@ -648,10 +656,7 @@ textarea::-webkit-input-placeholder{
     }
   
     form{
-  /* width: fit-content; */
   margin: 14px auto;
-  /* max-width: 600px; */
-  /* padding: 2%; */
   width: 500px;
 
 }
