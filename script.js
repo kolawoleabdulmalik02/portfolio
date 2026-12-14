@@ -9,8 +9,54 @@ colorBtn.addEventListener("click", () => {
 });
 
 
-document.querySelector('.hamburger').addEventListener('click', () =>
-document.querySelector('.nav-action').classList.toggle('active'));
+document.addEventListener("DOMContentLoaded", function () {
+
+    const hamburger = document.getElementById("hamburger");
+    const hamburgerIcon = document.getElementById("hamburgerIcon");
+    const navLinks = document.getElementById("mobileMenu");
+
+    // Open and close hamburger menu
+
+    hamburger.addEventListener("click", function () {
+
+        const isOpen = navLinks.classList.toggle("active");
+
+        if (isOpen) {
+
+            hamburgerIcon.classList.replace("fa-bars", "fa-xmark");
+
+            hamburger.setAttribute("aria-expanded", "true");
+            hamburger.setAttribute("aria-label", "Close navigation menu");
+
+        } else {
+
+            hamburgerIcon.classList.replace("fa-xmark", "fa-bars");
+
+            hamburger.setAttribute("aria-expanded", "false");
+            hamburger.setAttribute("aria-label", "Open navigation menu");
+
+        }
+
+    });
+
+    // Close menu when a navigation link is clicked
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navLinks.classList.remove("active");
+
+            hamburgerIcon.classList.replace("fa-xmark", "fa-bars");
+
+            hamburger.setAttribute("aria-expanded", "false");
+            hamburger.setAttribute("aria-label", "Open navigation menu");
+
+        });
+
+    });
+
+});
 
 const observerOptions = {
   root: null,

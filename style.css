@@ -115,20 +115,21 @@ a:focus-visible {
     background: transparent;
     border: none;
 }
+.hamburger{
+     display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.7rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    position: relative;
+    z-index: 1002;
+    -webkit-appearance: none;
+    appearance: none;
+    touch-action: manipulation;
+}
 
- .hamburger{
-  background: none;
-  border: 0;
-  padding: 8px;
-  cursor: pointer;
-  position: relative;
-  z-index: 1001;
-  display: none;
-  font-size: 20px;
- }
- .hamburger i, .hamburger svg{
-  pointer-events: none
- }
 .hero-section{
             background: linear-gradient(to left, rgba(0,0,0,0.4)), url();
             height: 100vh;
