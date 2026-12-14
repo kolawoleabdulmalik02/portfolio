@@ -43,26 +43,26 @@ a:focus-visible {
   outline: 10px solid var(--secondary);
   outline-offset: 4px;
 }
-.nav-container{
-  width: 100%;
-  min-height: 75px;
-  padding: 18px 8%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  background: var(--background);
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 100;
+ .nav-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 7%;
+    position: relative;
+    z-index: 1000;
+    background: var(--background);
+    border-bottom: 1px solid var(--border);
+}
+.nav-action {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
 }
 #colorBtn{
   border: none;
   font-size: 17px;
   padding: 0;
-  /* margin: 0; */
-  /* margin-bottom: 20px; */
 }
 #colorBtn:hover {
   transform: scale(1.05);
@@ -93,28 +93,18 @@ a:focus-visible {
   
 }
 
-.nav-container .nav-action a {
+.nav-action > a {
   color: var(--muted);
   font-size: 0.95rem;
   transition: color 0.3s ease;
   text-decoration: none;
   font-size: 20px;
 }
-.nav-action ul{
-  display: flex;
-   gap: 25px;
-}
-
-
-.nav-container .nav-action a:hover {
+.nav-action > a:hover {
   color: var(--primary);
   border-bottom: 2px solid var(--primary);
 }
-.menu-toggle{
-    display: none;
-    background: transparent;
-    border: none;
-}
+
 .hamburger{
      display: none;
     background: transparent;
@@ -739,6 +729,30 @@ button{
 
 }
 
+
+    .nav-action {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+
+        position: absolute;
+        top: 84%;
+        left: 0;
+
+        width: 100%;
+        padding: 2rem 1rem;
+
+        background: var(--background);
+
+        z-index: 1001;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-action.active {
+        display: flex;
+    }
+
   .logo{
     font-size: 20px;
   }
@@ -747,29 +761,7 @@ button{
     display: block;
   }
 
-  .nav-action {
-    display: none;
-    flex-direction: column;
-    position: absolute;
-    top: 85%;
-    left: 0;
-    width: 100%;
-      background: var(--background); 
-    padding: 1.5rem 0;
-    text-align: center;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  }
-
-  .nav-action.active {
-    display: block !important;
-  }
-
-  .nav-action li {
-    margin: 0.75rem 0;
-  }
-  .nav-action ul{
-    flex-direction: column;
-}
+  
     .hero-section{
       height: 75vh;
     }
