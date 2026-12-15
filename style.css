@@ -910,8 +910,8 @@ button{
 }
 form{
   width: fit-content;
-  margin: 0;
-  max-width: 320px;
+  margin: auto;
+  max-width: 330px;
   padding: 2%;
 }
 .count{
@@ -943,6 +943,9 @@ button{
 @media(max-width:360px){
   #colorBtn{
     margin-left: 25px;
+  }
+  .my-service{
+    margin: 0;
   }
 }
  .reveal {
