@@ -414,9 +414,7 @@ input::-webkit-input-placeholder{
 .name input{
    width: 248px;
 }
-.subject input{
-  width: 500px;
-}
+
 textarea{
   width: 500px;
   background: transparent;
@@ -653,9 +651,6 @@ textarea::-webkit-input-placeholder{
 
 }
 
-.subject input{
-  width: 500px;
-}
 textarea{
   width: 500px;
 }
@@ -708,7 +703,7 @@ button{
       max-width: 500px;
      }
      
-    .name input, .subject input{
+    .name input{
       width: 100%;
     }
     textarea, button{
@@ -719,8 +714,10 @@ button{
 
 @media(max-width:480px) {
   .nav-container{
-    padding: 6px 2%;
+    padding: 6px 6%;
     display: flex;
+    gap: 70px;
+   
   }
  #colorBtn{
   border: none;
@@ -774,8 +771,8 @@ button{
       font-size: 14px;
     }
      .hero-description p{  
-      width: 100%;
-      font-size: 15px;
+      width: 88%;
+      font-size: 14px;
       
      }
      .one, .two{
@@ -795,6 +792,10 @@ button{
      }
      .work p{
       font-size: 12px;
+     }
+     .about-me > p{
+      width: 100%;
+      font-size: 14px;
      }
      .my-services h4{
       font-size: 14px;
@@ -854,7 +855,7 @@ button{
       height: fit-content;
       padding: 10px;
      }
-     .services h5{
+     /* .services h5{
       margin: 8px;
      }
     .services h2{
@@ -864,7 +865,13 @@ button{
       width: 300px;
      margin: 8px;
      margin-top: 20px;
-    }
+    } */
+     .my-service{
+    margin: 20px auto;
+  }
+  .my-services{
+    width: 300px;
+  }
     .contact{
       height: fit-content;
       padding: 10px;
@@ -918,19 +925,16 @@ form{
   font-size: 10px;
 }
 .name input{
-  flex-direction: column;
-  width: 300px;
+  flex-direction: column; 
+  width: 100%;
 }
 
-.subject input{
-  width: 300px;
-}
 textarea{
-  width: 300px;
+  width: 100%;
 }
 
 button{
-  width: 300px;
+  width: 100%;
 }
 }
 .all-footer{
@@ -939,13 +943,27 @@ button{
 .right-footer{
   font-size: 12px;
 }
-
+@media (max-width:420px) {
+  .my-service{
+    
+    margin: 20px auto;
+  }
+}
 @media(max-width:360px){
   #colorBtn{
     margin-left: 25px;
   }
   .my-service{
     margin: 0;
+  }
+  .my-services{
+    width: 270px;
+  }
+  form{
+    max-width: 280px;
+  }
+  .name input{
+    width: 100%;
   }
 }
  .reveal {
