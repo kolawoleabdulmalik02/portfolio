@@ -104,3 +104,7 @@ capsuleBtn.addEventListener('click', () => {
     behavior:"smooth"
   });
 });
+
+
+var msg = document.getElementById("msg");
+  msg.addEventListener("input", function () { document.getElementById("n").textContent = msg.value.length; });

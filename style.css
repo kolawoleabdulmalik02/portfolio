@@ -430,6 +430,7 @@ textarea{
 textarea::-webkit-input-placeholder{
   color:var(--muted);
 }
+.count { text-align: right; color: var(--muted); font-size: .8rem; margin-top: .2rem; }
  button{
   padding: 12px;
   width: 100%;
@@ -910,8 +911,11 @@ button{
 form{
   width: fit-content;
   margin: 0;
-  max-width: 350px;
+  max-width: 320px;
   padding: 2%;
+}
+.count{
+  font-size: 10px;
 }
 .name input{
   flex-direction: column;

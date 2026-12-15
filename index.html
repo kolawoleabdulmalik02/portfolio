@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
     <title>KOLAWOLE|full-stack</title>
     <meta name="" content="lorem">
     <meta property="og:type" content="website">
@@ -257,21 +258,22 @@
         <form action="">
             <div class="name reveal">
             <label for="">
-                <input type="text" placeholder="Your Name">
+                <input type="text" placeholder="Your Name" required>
             </label>
             <label for="">                    
-                <input type="text" placeholder=" Your Email" autocomplete="email">
+                <input type="text" placeholder=" Your Email" autocomplete="email" required>
             </label>
             </div>
             <div class="subject reveal">
                 <label for="">
-                    <input type="text" placeholder="Subject">
+                    <input type="text" placeholder="Subject" required>
                 </label>
             </div>
-            <div class="reveal">
+            <div class="text reveal">
                 <label for="">
-                    <textarea name="" id="" placeholder="Your Message"></textarea>
+                    <textarea name="" id="msg" maxlength="500" placeholder="Your Message" required></textarea>
                 </label>
+                <div class="count"><span id="n">0</span>/500</div>
             </div>
 
             <div class="button reveal">
