@@ -673,7 +673,7 @@ button{
     font-size: 15px;
   }
 }
-@media (max-width:1024px) {
+@media (max-width:1080px) {
   .hero-section{
     height: 75vh;
   }
@@ -693,6 +693,12 @@ button{
       height: fit-content;
      }
 
+     .service{
+      height: fit-content;
+     }
+     .my-service{
+      display: block;
+     }
      .my-services{
       width: 350px;
      }
