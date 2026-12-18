@@ -404,6 +404,7 @@ input{
   color: white;
   outline: none;
   z-index: 999;
+  width: 100%;
   
 }
 input::-webkit-input-placeholder{
@@ -411,9 +412,7 @@ input::-webkit-input-placeholder{
 }
 
 
-.name input{
-   width: 248px;
-}
+
 
 textarea{
   width: 500px;
@@ -439,6 +438,14 @@ textarea::-webkit-input-placeholder{
   border: 2px solid var(--border);
    
 }
+.err{ 
+  color: var(--primary); 
+  font-size: .85rem; 
+  margin: 0;
+   min-height: 0; }
+
+
+
 .all-footer{
   display: flex;
   justify-content: space-around;

@@ -255,24 +255,33 @@
             <p>Location: <span>Kwara state,Nigeria. </span></p>
         </div>
 
-        <form action="">
+        <form action="" id="contactForm" novalidate>
             <div class="name reveal">
+             <div>   
             <label for="">
-                <input type="text" placeholder="Your Name" required>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your Name" required>
             </label>
+            <p class="err" id="name-err" role="alert"></p>
+            </div>
+
+             <div> 
             <label for="">                    
-                <input type="text" placeholder=" Your Email" autocomplete="email" required>
+                <input type="text" id="email" name="email" placeholder=" Your Email" autocomplete="email" required>
             </label>
+            <p class="err" id="email-err" role="alert"></p>
+             </div>
+            
             </div>
             <div class="text reveal">
                 <label for="">
-                    <textarea name="" id="msg" maxlength="500" placeholder="Your Message" required></textarea>
+                    <textarea id="msg" name="msg" maxlength="500" placeholder="Your Message" required></textarea>
                 </label>
                 <div class="count"><span id="n">0</span>/500</div>
+                 <p class="err" id="msg-err" role="alert"></p>
             </div>
 
             <div class="button reveal">
-            <button type="submit">Send Message</button>
+            <button type="submit" id="again">Send Message</button>
             </div>
         </form>
         </div>
