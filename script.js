@@ -106,31 +106,6 @@ capsuleBtn.addEventListener('click', () => {
 });
 
 
-// var msg = document.getElementById("msg");
-//   msg.addEventListener("input", function () { document.getElementById("n").textContent = msg.value.length; });
-
-// var f = document.getElementById("f");
-
-//   function fail(id, text) {
-//     var el = document.getElementById(id);
-//     var err = document.getElementById(id + "-err");
-//     if (el.setAttribute) el.setAttribute("aria-invalid", text ? "true" : "false");
-//     err.textContent = text || "";
-//     return !text;
-//   };
-
-//   function validate() {
-//     var ok = true, first = null;
-//     function check(id, text) { if (!fail(id, text)) { ok = false; if (!first) first = document.getElementById(id); } }
-//     var name = f.name.value.trim();
-//     var email = f.email.value.trim();
-//     check("name", name ? "" : "Enter your full name.");
-//     check("email", !email ? "Enter your email address." : (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "Enter an email address like name@example.com."));
-//     check("msg", f.msg.value.trim().length >= 10 ? "" : "Write at least 10 characters.");
-//     if (first) first.focus();
-//     return ok;
-//   };
-
  var f = document.getElementById("contactForm");
 
   function fail(id, text) {
