@@ -541,9 +541,11 @@ textarea::-webkit-input-placeholder{
   .nav-container{
     padding: 8px 4%;
     display: block;
+
   }
   .nav-action{
     margin-top: 12px;
+    gap: 1.3rem;
   }
   .service{
     height: fit-content;
@@ -672,7 +674,18 @@ button{
 }
 }
 
-@media (max-width:670px) {
+@media (max-width:680px) {
+  .nav-container{
+    padding:.6rem 4% ;
+    
+  }
+  .nav-action{
+    gap: .9rem;
+  }
+  .nav-action > a{
+    font-size: .85rem;
+  }
+  
   .work-with{
 
     display: block;
@@ -732,16 +745,17 @@ button{
 
 @media(max-width:480px) {
   .nav-container{
-    padding: 6px 6%;
+    padding: 6px;
     display: flex;
-    gap: 70px;
+   justify-content: space-between;
+    
    
   }
  #colorBtn{
   border: none;
   padding: 0;
   text-align: center;
-  margin-left: 50px;
+  
 
 }
 
@@ -775,6 +789,7 @@ button{
 
      .hamburger {
     display: block;
+    font-size: 1.5rem;
   }
 
   
@@ -950,15 +965,18 @@ button{
   font-size: 12px;
 }
 @media (max-width:420px) {
+  .logo{
+    font-size: 1rem;
+  }
+  .hamburger{
+    font-size: 1.3rem;
+  }
   .my-service{
-    
     margin: 20px auto;
   }
 }
 @media(max-width:360px){
-  #colorBtn{
-    margin-left: 25px;
-  }
+ 
   .my-service{
     margin: 0;
   }
